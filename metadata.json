@@ -1,0 +1,6 @@
+{
+  "name": "NexusAI CRM",
+  "description": "An AI-powered CRM with WhatsApp integration, teachable AI chatbot, and sales funnel management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["firebase", "ai_chatbot", "data_analytics"]
+}
